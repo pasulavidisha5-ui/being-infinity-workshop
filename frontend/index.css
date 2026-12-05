@@ -21,3 +21,19 @@ h3{
     border-radius: 10px;
     padding: 4px;
 }
+#navbar{
+border-style: solid;
+text-align: center;
+padding: 10px;
+margin-bottom: 3%;
+background-color: bisque;
+}
+#navbar a{
+    padding: 20px;
+    text-decoration: none;
+    color: blue;
+
+}
+body{
+    margin: 0px;
+}
